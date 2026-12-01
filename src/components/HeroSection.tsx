@@ -1,4 +1,5 @@
 import { ResilientImage } from './ResilientImage';
+import heroBookstandImg from '../assets/images/hero_bookstand_desk_1795497270785.jpg';
 
 interface HeroSectionProps {
   onNavigate: (id: string) => void;
@@ -42,7 +43,7 @@ export function HeroSection({ onNavigate }: HeroSectionProps) {
 
           <div className="hero-area-photo bg-[#f8fafc] border border-[#e2e8f0] rounded-lg overflow-hidden aspect-[4/3] w-full">
             <ResilientImage
-              src="/src/assets/images/hero_bookstand_desk_1795497270785.jpg"
+              src={heroBookstandImg}
               alt="도서관 책상 위 SILENT 350 독서대에 전공책을 올려둔 모습"
               caption="도서관 책상 위 SILENT 350 독서대에 전공책을 올려둔 모습"
               width={1200}

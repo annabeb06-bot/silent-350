@@ -1,6 +1,10 @@
 import { useState, useEffect, useRef } from 'react';
 import { X, Play, Pause, RotateCcw, Maximize2 } from 'lucide-react';
 import { ResilientImage } from './ResilientImage';
+import sceneStudentLibraryImg from '../assets/images/scene_student_library_1795502962660.jpg';
+import sceneBackpackSlimImg from '../assets/images/scene_backpack_slim_1795502961928.jpg';
+import videoPosterVerticalImg from '../assets/images/video_poster_vertical_1795502962391.jpg';
+import detailSilentHingeImg from '../assets/images/detail_silent_hinge_1795497270883.jpg';
 
 interface GalleryPhoto {
   id: string;
@@ -12,13 +16,13 @@ interface GalleryPhoto {
 const GALLERY_PHOTOS: GalleryPhoto[] = [
   {
     id: 'library-study',
-    src: '/src/assets/images/scene_student_library_1795502962660.jpg',
+    src: sceneStudentLibraryImg,
     alt: '도서관 열람실에서 SILENT 350 독서대를 사용하는 대학생',
     caption: '도서관 열람실 사용 장면',
   },
   {
     id: 'backpack-carry',
-    src: '/src/assets/images/scene_backpack_slim_1795502961928.jpg',
+    src: sceneBackpackSlimImg,
     alt: '접어서 백팩에 넣는 1.5cm 슬림한 SILENT 350 독서대',
     caption: '1.5cm 슬림 접이식 휴대 장면',
   },
@@ -35,19 +39,19 @@ const VIDEO_STEPS: VideoStep[] = [
   {
     label: '1단계 · 35° 필기 각도',
     detail: '전공책 거치 및 요약 필기',
-    imageSrc: '/src/assets/images/video_poster_vertical_1795502962391.jpg',
+    imageSrc: videoPosterVerticalImg,
     imageAlt: 'SILENT 350 세로 제품 시연 장면',
   },
   {
     label: '2단계 · 45° 무소음 전환',
     detail: '열람실 정숙 유지 각도 조절',
-    imageSrc: '/src/assets/images/detail_silent_hinge_1795497270883.jpg',
+    imageSrc: detailSilentHingeImg,
     imageAlt: 'SILENT 350 무소음 힌지 전환 장면',
   },
   {
     label: '3단계 · 55° 정독 및 1.5cm 수납',
     detail: '바른 자세 정독 후 슬림 폴딩',
-    imageSrc: '/src/assets/images/scene_backpack_slim_1795502961928.jpg',
+    imageSrc: sceneBackpackSlimImg,
     imageAlt: 'SILENT 350 슬림 폴딩 보관 장면',
   },
 ];
