@@ -11,6 +11,16 @@ interface ResilientImageProps {
   loading?: 'eager' | 'lazy';
 }
 
+function resolveWithBaseUrl(path: string): string {
+  const baseUrl = import.meta.env.BASE_URL.endsWith('/')
+    ? import.meta.env.BASE_URL
+    : `${import.meta.env.BASE_URL}/`;
+  if (path.startsWith('/') && !path.startsWith(baseUrl)) {
+    return `${baseUrl}${path.slice(1)}`;
+  }
+  return path;
+}
+
 export function ResilientImage({
   src,
   alt,
@@ -21,6 +31,7 @@ export function ResilientImage({
   loading,
 }: ResilientImageProps) {
   const [hasError, setHasError] = useState(false);
+  const resolvedSrc = resolveWithBaseUrl(src);
 
   if (hasError) {
     return (
@@ -37,7 +48,7 @@ export function ResilientImage({
 
   return (
     <img
-      src={src}
+      src={resolvedSrc}
       alt={alt}
       width={width}
       height={height}
