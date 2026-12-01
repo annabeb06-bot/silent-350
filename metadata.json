@@ -1,0 +1,8 @@
+{
+  "name": "SILENT 350 무소음 독서대",
+  "description": "대학생과 수험생을 위한 초경량 무소음 3단 각도 조절 독서대 SILENT 350 제품 소개 페이지",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
